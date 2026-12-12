@@ -4,7 +4,7 @@ A 2D browser game about running a fictional power station, designed by Louis. St
 
 ## Play
 
-[Download the game HTML](./index.html), then open it in Safari, Chrome or another modern browser. On GitHub, use **Download raw file** rather than opening the source preview. No installation, account, game server or external assets are needed.
+[Download the game HTML](Reactor Control Centre 14.3 - Shift Notices.html), then open it in Safari, Chrome or another modern browser. On GitHub, use **Download raw file** rather than opening the source preview. No installation, account, game server or external assets are needed.
 
 - **Normal Mode**: Use the guided startup, then start a scored shift from **Desk → Shift Control**. The trigger points and deadlines are game rules.
 - **Sandbox Mode**: Start with a running station and unlimited in-game funds. Use **Game Control** to practise the calls and console workflows.
